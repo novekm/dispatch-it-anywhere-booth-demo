@@ -1,0 +1,8 @@
+[project]
+name = "relnotes"
+version = "0.1.0"
+description = "Turn a list of changes into release notes in Markdown"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
