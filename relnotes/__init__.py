@@ -11,6 +11,8 @@ def format_notes(lines):
     """Group conventional-commit style lines ("feat: ...") into Markdown sections."""
     grouped = {}
     for line in lines:
+        if not line.strip():
+            continue
         kind, _, text = line.partition(":")
         title = SECTIONS.get(kind.strip(), "Other")
         grouped.setdefault(title, []).append(text.strip())
